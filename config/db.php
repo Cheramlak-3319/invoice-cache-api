@@ -1,7 +1,7 @@
 <?php
 $host = "localhost";
 $user = "root";
-$password = "9Bcts_2015";
+$password = "";
 $database = "invoice_system";
 
 $conn = new mysqli($host, $user, $password, $database);
